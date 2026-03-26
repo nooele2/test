@@ -1,0 +1,27 @@
+/* SectionHeader — title + "See all >" link row */
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-bottom: 16px;
+}
+
+.section-header__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--theme-text-primary);
+}
+
+.section-header__link {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--theme-text-primary);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}

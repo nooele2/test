@@ -1,0 +1,482 @@
+/* Order Tracking (Delivery) Page Styles
+   Matches Figma Order Details — Delivery tracking hi-fi design.
+   Dark nav bar, map area, card-based content, gold accent.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.ot-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav Bar ── */
+.ot-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+  z-index: 10;
+}
+
+.ot-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.ot-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Map Area ── */
+.ot-map {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  background-color: #e8e4d8;
+  overflow: hidden;
+}
+
+.ot-map__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+/* Map Markers */
+.ot-map__marker {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.ot-map__marker--rider {
+  top: 38%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ot-map__marker--restaurant {
+  top: 55%;
+  right: 22%;
+  transform: translateY(-50%);
+}
+
+.ot-map__marker--user {
+  top: 18%;
+  right: 28%;
+  transform: translateY(-50%);
+}
+
+.ot-map__marker-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ot-map__marker-icon--rider {
+  background-color: #c59334;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.ot-map__marker-icon--restaurant {
+  background-color: #c59334;
+  color: #ffffff;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.ot-map__marker-icon--user {
+  background-color: #333333;
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.ot-map__marker-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: #111111;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.ot-map__marker-name {
+  font-size: 9px;
+  font-weight: 600;
+  color: #111111;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 1px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Body ── */
+.ot-body {
+  flex: 1;
+  padding: 20px 20px 32px;
+}
+
+/* ── Order Info Row ── */
+.ot-order-info {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.ot-order-info__left {
+  flex: 1;
+}
+
+.ot-order-info__id {
+  font-size: 12px;
+  font-weight: 500;
+  color: #909090;
+  margin-bottom: 2px;
+}
+
+.ot-order-info__status {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.ot-order-info__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.ot-order-info__eta-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 2px solid #c59334;
+  border-radius: 20px;
+  padding: 5px 12px;
+  color: #c59334;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ot-order-info__eta-time {
+  font-size: 11px;
+  font-weight: 500;
+  color: #909090;
+  margin-top: 2px;
+}
+
+/* ── Progress Tracker ── */
+.ot-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+.ot-progress__step {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ot-progress__step--completed {
+  background-color: #c59334;
+  color: #ffffff;
+}
+
+.ot-progress__step--active {
+  background-color: #c59334;
+  color: #ffffff;
+}
+
+.ot-progress__step--pending {
+  background-color: #e8e8e8;
+  color: #999999;
+}
+
+.ot-progress__line {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.ot-progress__line--filled {
+  background-color: #c59334;
+}
+
+.ot-progress__line--empty {
+  background-color: #e8e8e8;
+}
+
+/* ── Notify Buttons ── */
+.ot-notify {
+  margin-bottom: 20px;
+}
+
+.ot-notify__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+.ot-notify__buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.ot-notify__btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 10px;
+  background-color: #111111;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.ot-notify__btn:active {
+  opacity: 0.85;
+}
+
+.ot-notify__btn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* ── Address Card ── */
+.ot-address-card {
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  gap: 14px;
+}
+
+.ot-address-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(197, 147, 52, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #c59334;
+}
+
+.ot-address-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ot-address-card__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #c59334;
+  margin-bottom: 4px;
+}
+
+.ot-address-card__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #111111;
+  line-height: 1.5;
+}
+
+/* ── Contact Card ── */
+.ot-contact-card {
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ot-contact-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(197, 147, 52, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #c59334;
+}
+
+.ot-contact-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ot-contact-card__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #c59334;
+  margin-bottom: 2px;
+}
+
+.ot-contact-card__value {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.ot-contact-card__action {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #c59334;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c59334;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ot-contact-card__action:active {
+  background: rgba(197, 147, 52, 0.08);
+}
+
+/* ── Delivery Fee Row ── */
+.ot-fee-row {
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ot-fee-row__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(197, 147, 52, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #c59334;
+}
+
+.ot-fee-row__label {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.ot-fee-row__amount {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111111;
+}
+
+/* ── Bottom Action Bar ── */
+.ot-bottom-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px 24px;
+  background-color: var(--theme-bg);
+  border-top: 1px solid var(--theme-border);
+}
+
+.ot-bottom-bar__chat {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  border: 1.5px solid #d9d9d9;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111111;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ot-bottom-bar__chat:active {
+  background: #f5f5f5;
+}
+
+.ot-bottom-bar__contact {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 12px;
+  background-color: #c59334;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.ot-bottom-bar__contact:active {
+  opacity: 0.85;
+}

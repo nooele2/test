@@ -1,0 +1,229 @@
+/* Login Page Styles
+   Clean auth form layout — white bg, no bottom nav.
+   Gold accent for CTA text & links, black primary button.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.login-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Top Nav ── */
+.login-nav {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.login-nav__back {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111111;
+  cursor: pointer;
+}
+
+/* ── Body ── */
+.login-body {
+  flex: 1;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Title ── */
+.login-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+
+/* ── Error Banner ── */
+.login-error {
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 14px;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+/* ── Success Banner ── */
+.login-success {
+  background: #f0fdf4;
+  color: #16a34a;
+  font-size: 14px;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+/* ── Form ── */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Field Group ── */
+.login-field {
+  margin-bottom: 16px;
+}
+
+.login-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.login-label__req {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: #111111;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.login-input::placeholder {
+  color: #9ca3af;
+}
+
+.login-input:focus {
+  border-color: #111111;
+}
+
+/* ── Forgot Password ── */
+.login-forgot {
+  display: block;
+  text-align: right;
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 400;
+  color: #333333;
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+}
+
+/* ── Login Button ── */
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #c59334;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.login-btn:active {
+  opacity: 0.85;
+}
+
+/* ── Divider ── */
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.login-divider__line {
+  flex: 1;
+  height: 1px;
+  background-color: #e5e5e5;
+}
+
+.login-divider__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #999999;
+  white-space: nowrap;
+}
+
+/* ── Google Button ── */
+.login-google-btn {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #111111;
+  border-radius: 8px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.login-google-btn:active {
+  background-color: #f9f9f9;
+}
+
+.login-google-btn__icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.login-google-btn__text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+  font-family: var(--font-sans);
+}
+
+/* ── Sign Up Footer ── */
+.login-signup {
+  margin-top: auto;
+  padding-bottom: 40px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #666666;
+}
+
+.login-signup__link {
+  color: #c59334;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 14px;
+  font-family: var(--font-sans);
+}

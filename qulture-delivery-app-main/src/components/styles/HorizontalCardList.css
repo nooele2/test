@@ -1,0 +1,47 @@
+/* HorizontalCardList — scrollable row of cards */
+
+.horizontal-card-list-wrap {
+  position: relative;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.horizontal-card-list {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.horizontal-card-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Fade mask on the right edge to hint more content */
+.horizontal-card-list-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 100%;
+  background: linear-gradient(to left, var(--theme-bg, #111111), transparent);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Empty state for sections with no items */
+.horizontal-card-list__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 120px;
+  padding: 20px;
+  color: #888;
+  font-size: 13px;
+  text-align: center;
+}

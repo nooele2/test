@@ -1,0 +1,343 @@
+/* Address Page Styles
+   Matches Figma Address hi-fi design.
+   Dark nav bar, light theme body, gold accent.
+   Bottom sheet for edit / add flows.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.address-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav Bar ── */
+.address-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.address-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.address-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Address List ── */
+.address-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* ── Address Card ── */
+.address-card {
+  padding: 18px 20px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.address-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.address-card__contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.address-card__name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--theme-text-primary);
+}
+
+.address-card__phone {
+  font-size: 14px;
+  font-weight: 400;
+  color: #888888;
+}
+
+.address-card__edit {
+  background: none;
+  border: 0;
+  color: #c59334;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  padding: 4px 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.address-card__edit:active {
+  opacity: 0.7;
+}
+
+/* ── Address Text ── */
+.address-card__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--theme-text-primary);
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+/* ── Default Badge ── */
+.address-card__badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #888888;
+  padding: 4px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 14px;
+}
+
+/* ── Footer / Add Address Button ── */
+.address-footer {
+  padding: 16px 20px 28px;
+  background-color: var(--theme-bg);
+  border-top: 1px solid var(--theme-border);
+  margin-top: auto;
+}
+
+.address-add-btn {
+  width: 100%;
+  padding: 15px;
+  border: 1.5px solid #c59334;
+  border-radius: 8px;
+  background: none;
+  color: #c59334;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.15s ease;
+}
+
+.address-add-btn:active {
+  opacity: 0.7;
+}
+
+/* ── Bottom Sheet Overlay ── */
+.address-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 100;
+  animation: address-fadeIn 0.2s ease;
+}
+
+@keyframes address-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ── Bottom Sheet ── */
+.address-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 402px;
+  background-color: #ffffff;
+  border-radius: 16px 16px 0 0;
+  padding: 20px;
+  z-index: 101;
+  animation: address-slideUp 0.25s ease;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+@keyframes address-slideUp {
+  from { transform: translateX(-50%) translateY(100%); }
+  to { transform: translateX(-50%) translateY(0); }
+}
+
+.address-sheet__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.address-sheet__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.address-sheet__close {
+  position: absolute;
+  right: 0;
+  background: none;
+  border: 0;
+  color: #111111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+/* ── Sheet Form Fields ── */
+.address-sheet-form {
+  margin-bottom: 16px;
+}
+
+.address-sheet-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.address-sheet-label__req {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.address-sheet-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: #111111;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.address-sheet-input::placeholder {
+  color: #9ca3af;
+}
+
+.address-sheet-input:focus {
+  border-color: #111111;
+}
+
+.address-sheet-textarea {
+  resize: vertical;
+  min-height: 80px;
+  line-height: 1.5;
+}
+
+/* ── Default Toggle ── */
+.address-default-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.address-default-toggle input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #111111;
+  cursor: pointer;
+}
+
+.address-default-toggle__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111111;
+}
+
+/* ── Sheet Save Button ── */
+.address-sheet-save {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #c59334;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.address-sheet-save:active {
+  opacity: 0.85;
+}
+
+.address-sheet-save:disabled,
+.address-sheet-delete:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* ── Sheet Error ── */
+.address-sheet-error {
+  font-size: 13px;
+  font-weight: 500;
+  color: #d32f2f;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* ── Loading / Empty States ── */
+.address-loading,
+.address-empty {
+  text-align: center;
+  color: #999999;
+  font-size: 14px;
+  padding: 32px 20px;
+}
+
+/* ── Sheet Delete Button ── */
+.address-sheet-delete {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: #dc2626;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.address-sheet-delete:active {
+  opacity: 0.7;
+}

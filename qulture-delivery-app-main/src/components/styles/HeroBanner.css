@@ -1,0 +1,131 @@
+/* HeroBanner — split-layout promotional carousel
+   Left: food image (55%)  |  Right: dark text panel (45%)
+   A gradient blends the image edge into the dark panel.
+*/
+
+.hero-banner {
+  position: relative;
+  display: flex;
+  height: 220px;
+  background-color: #111111;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+/* ── Left: image panel ── */
+.hero-banner__image-panel {
+  position: relative;
+  width: 55%;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.hero-banner__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  animation: heroBannerFadeIn 0.5s ease;
+}
+
+/* Gradient that blends the image's right edge into the dark panel */
+.hero-banner__blend {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to left,
+    #111111 0%,
+    rgba(17, 17, 17, 0.6) 40%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+@keyframes heroBannerFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Right: text content ── */
+.hero-banner__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  text-align: right;
+  padding: 20px 20px 36px 0;
+  z-index: 1;
+}
+
+.hero-banner__label {
+  font-size: 10px;
+  color: var(--color-accent);
+  margin-bottom: 7px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.hero-banner__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hero-banner__price {
+  font-size: 20px;
+  color: white;
+  font-weight: 700;
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+.hero-banner__cta {
+  background-color: var(--color-accent);
+  color: white;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 8px 24px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Dot indicators ── */
+.hero-banner__dots {
+  position: absolute;
+  bottom: 12px;
+  left: 20px;
+  display: flex;
+  gap: 6px;
+  z-index: 3;
+}
+
+.hero-banner__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.4);
+  transition: background-color 0.2s ease, width 0.2s ease;
+}
+
+.hero-banner__dot--active {
+  background-color: var(--color-accent);
+  width: 20px;
+}

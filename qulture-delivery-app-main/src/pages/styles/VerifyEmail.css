@@ -1,0 +1,159 @@
+/* Verify Email Page Styles
+   6-digit code verification for sign-up flow.
+   White bg, no bottom nav.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.ve-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Top Nav ── */
+.ve-nav {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.ve-nav__back {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111111;
+  cursor: pointer;
+}
+
+/* ── Body ── */
+.ve-body {
+  flex: 1;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Title ── */
+.ve-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 16px;
+}
+
+/* ── Subtitle ── */
+.ve-subtitle {
+  font-size: 14px;
+  font-weight: 400;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+/* ── Code Input Group ── */
+.ve-code-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.ve-code-input {
+  width: 48px;
+  height: 54px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #d9d9d9;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  color: #111111;
+  outline: none;
+  caret-color: #c59334;
+  transition: background-color 0.15s ease;
+}
+
+.ve-code-input:focus {
+  background-color: #cbcbcb;
+}
+
+/* ── CTA Button ── */
+.ve-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #c59334;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.ve-btn:active {
+  opacity: 0.85;
+}
+
+/* ── Footer Link ── */
+.ve-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #666666;
+}
+
+.ve-footer__link {
+  color: #c59334;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 14px;
+  font-family: var(--font-sans);
+}
+
+.ve-footer__link:disabled {
+  color: #aaaaaa;
+  cursor: default;
+}
+
+.ve-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* ── Feedback Messages ── */
+.ve-error {
+  font-size: 13px;
+  font-weight: 500;
+  color: #d32f2f;
+  text-align: center;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.ve-success {
+  font-size: 13px;
+  font-weight: 500;
+  color: #2e7d32;
+  text-align: center;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}

@@ -1,0 +1,153 @@
+/* Dietary Preference Page Styles
+   Matches Figma Dietary Preference hi-fi design.
+   Dark nav bar, light theme body, gold accent.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.dietary-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav Bar ── */
+.dietary-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.dietary-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.dietary-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Body ── */
+.dietary-body {
+  flex: 1;
+  padding: 24px 20px 0;
+}
+
+/* ── Description ── */
+.dietary-desc {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--theme-text-primary);
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* ── Options List ── */
+.dietary-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Single Option Row ── */
+.dietary-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dietary-option__checkbox {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #333333;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+  background: transparent;
+}
+
+.dietary-option__checkbox--checked {
+  background-color: #111111;
+  border-color: #111111;
+}
+
+.dietary-option__checkbox--checked svg {
+  color: #ffffff;
+}
+
+.dietary-option__label {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--theme-text-primary);
+  line-height: 1.4;
+}
+
+/* ── Other Input ── */
+.dietary-other-input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #d9d9d9;
+  font-size: 14px;
+  font-family: var(--font-sans);
+  color: var(--theme-text-primary);
+  outline: none;
+  transition: background-color 0.15s ease;
+}
+
+.dietary-other-input::placeholder {
+  color: #909090;
+}
+
+.dietary-other-input:focus {
+  background-color: #cfcfcf;
+}
+
+/* ── Footer / Save Button ── */
+.dietary-footer {
+  padding: 16px 20px 28px;
+  background-color: var(--theme-bg);
+  border-top: 1px solid var(--theme-border);
+  margin-top: auto;
+}
+
+.dietary-save-btn {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #c59334;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.dietary-save-btn:active {
+  opacity: 0.85;
+}

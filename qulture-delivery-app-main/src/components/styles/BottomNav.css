@@ -1,0 +1,71 @@
+/* Bottom Navigation Styles
+   Uses --theme-* variables from index.css
+*/
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 402px;
+  z-index: 50;
+  background-color: white;
+  box-shadow: 0px -4px 4px rgba(0, 0, 0, 0.25);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.bottom-nav__inner {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 17px 30px;
+}
+
+.bottom-nav__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  transition: color 0.15s ease;
+  text-decoration: none;
+  color: var(--theme-nav-inactive);
+}
+
+.bottom-nav__link:hover {
+  color: var(--theme-text-secondary);
+}
+
+.bottom-nav__link--active {
+  color: var(--color-accent);
+}
+
+.bottom-nav__label {
+  font-size: 10px;
+  font-weight: 400;
+}
+
+/* Icon wrapper for badge positioning */
+.bottom-nav__icon-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.bottom-nav__badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background-color: var(--color-accent, #c59334);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  pointer-events: none;
+}

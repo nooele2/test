@@ -1,0 +1,78 @@
+/* CardSkeleton — shimmer loading placeholders */
+
+.card-skeleton {
+  flex-shrink: 0;
+  width: 160px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Grid variant — full width inside a 2-col grid */
+.menu-card-skeleton {
+  width: 100%;
+}
+
+.card-skeleton__image {
+  height: 95px;
+}
+
+.card-skeleton__body {
+  padding: 10px 9px 12px;
+}
+
+/* ── Shared skeleton primitives ── */
+.skeleton-pulse {
+  background: linear-gradient(
+    90deg,
+    #2a2a2a 25%,
+    #3a3a3a 50%,
+    #2a2a2a 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+  height: 100%;
+}
+
+.skeleton-line {
+  background: linear-gradient(
+    90deg,
+    #2a2a2a 25%,
+    #3a3a3a 50%,
+    #2a2a2a 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+.skeleton-line--title {
+  height: 10px;
+  width: 80%;
+  margin-bottom: 8px;
+  animation-delay: 0s;
+}
+
+.skeleton-line--desc {
+  height: 8px;
+  width: 100%;
+  margin-bottom: 14px;
+  animation-delay: 0.15s;
+}
+
+.skeleton-line--price {
+  height: 12px;
+  width: 40px;
+  animation-delay: 0.3s;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

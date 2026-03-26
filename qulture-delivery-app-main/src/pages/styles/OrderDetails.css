@@ -1,0 +1,352 @@
+/* Order Details Page Styles
+   Matches Figma Order Details hi-fi design.
+   Dark nav bar, light theme body, gold accent.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.od-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav Bar ── */
+.od-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.od-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.od-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Body ── */
+.od-body {
+  flex: 1;
+  padding: 20px 20px 40px;
+}
+
+/* ── Pick-Up Card ── */
+.od-pickup-card {
+  border: 2px solid #c59334;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fdf8ee 0%, #fef9f0 100%);
+  padding: 24px 20px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.od-pickup-card__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #c59334;
+  margin-bottom: 4px;
+}
+
+.od-pickup-card__number {
+  font-size: 42px;
+  font-weight: 800;
+  color: #111111;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.od-pickup-card__order-id {
+  font-size: 12px;
+  font-weight: 400;
+  color: #909090;
+}
+
+/* ── Current Status ── */
+.od-status {
+  margin-bottom: 20px;
+}
+
+.od-status__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #909090;
+  margin-bottom: 2px;
+}
+
+.od-status__value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #c59334;
+}
+
+/* ── Progress Tracker ── */
+.od-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 24px;
+  padding: 0 20px;
+}
+
+.od-progress__step {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.od-progress__step--completed {
+  background-color: #c59334;
+  color: #ffffff;
+}
+
+.od-progress__step--active {
+  background-color: #c59334;
+  color: #ffffff;
+}
+
+.od-progress__step--pending {
+  background-color: #e8e8e8;
+  color: #999999;
+}
+
+.od-progress__line {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.od-progress__line--filled {
+  background-color: #c59334;
+}
+
+.od-progress__line--empty {
+  background-color: #e8e8e8;
+}
+
+/* ── Estimated Time ── */
+.od-estimate {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.od-estimate__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #c59334;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #c59334;
+}
+
+.od-estimate__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.od-estimate__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #909090;
+}
+
+.od-estimate__time {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111111;
+}
+
+/* ── Notify Buttons ── */
+.od-notify {
+  margin-bottom: 24px;
+}
+
+.od-notify__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+.od-notify__buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.od-notify__btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 10px;
+  background-color: #111111;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.od-notify__btn:active {
+  opacity: 0.85;
+}
+
+.od-notify__btn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* ── Address Card ── */
+.od-address-card {
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 14px;
+}
+
+.od-address-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(197, 147, 52, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #c59334;
+}
+
+.od-address-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.od-address-card__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #c59334;
+  margin-bottom: 4px;
+}
+
+.od-address-card__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #111111;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.od-address-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #c59334;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+/* ── Contact Card ── */
+.od-contact-card {
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.od-contact-row {
+  display: flex;
+  align-items: center;
+  padding: 16px 18px;
+  gap: 14px;
+}
+
+.od-contact-row + .od-contact-row {
+  border-top: 1px solid #eeeeee;
+}
+
+.od-contact-row__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(197, 147, 52, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #c59334;
+}
+
+.od-contact-row__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.od-contact-row__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #c59334;
+  margin-bottom: 2px;
+}
+
+.od-contact-row__value {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.od-contact-row__action {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #c59334;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c59334;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.od-contact-row__action:active {
+  background: rgba(197, 147, 52, 0.08);
+}

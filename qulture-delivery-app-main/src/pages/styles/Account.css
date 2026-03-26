@@ -1,0 +1,375 @@
+/* Account Page Styles
+   Profile management with bottom sheet modals.
+   Dark navbar, row-based settings, gender + birthday +
+   country + phone + email + password sheets.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.acc-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Dark Navbar ── */
+.acc-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.acc-navbar__back {
+  position: absolute;
+  left: 16px;
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.acc-navbar__title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ── Body ── */
+.acc-body {
+  flex: 1;
+  padding: 0 20px;
+}
+
+/* ── Avatar ── */
+.acc-avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 28px 0 8px;
+}
+
+.acc-avatar__img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.acc-avatar__placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+}
+
+.acc-avatar__name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111111;
+  margin-top: 10px;
+}
+
+/* ── Row Group ── */
+.acc-group {
+  margin-top: 24px;
+}
+
+.acc-group + .acc-group {
+  margin-top: 28px;
+}
+
+/* ── Row ── */
+.acc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px solid #eeeeee;
+  background: none;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  width: 100%;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.acc-row__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.acc-row__right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.acc-row__value {
+  font-size: 14px;
+  font-weight: 400;
+  color: #666666;
+}
+
+.acc-row__chevron {
+  color: #999999;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Bottom Sheet Overlay ── */
+.acc-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 100;
+  animation: acc-fadeIn 0.2s ease;
+}
+
+@keyframes acc-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ── Bottom Sheet ── */
+.acc-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 402px;
+  background-color: #ffffff;
+  border-radius: 16px 16px 0 0;
+  padding: 20px;
+  z-index: 101;
+  animation: acc-slideUp 0.25s ease;
+}
+
+@keyframes acc-slideUp {
+  from { transform: translateX(-50%) translateY(100%); }
+  to { transform: translateX(-50%) translateY(0); }
+}
+
+.acc-sheet__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.acc-sheet__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.acc-sheet__close {
+  position: absolute;
+  right: 0;
+  background: none;
+  border: 0;
+  color: #111111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+/* ── Gender Options ── */
+.acc-gender-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.acc-country-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 50vh;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.acc-country-list::-webkit-scrollbar {
+  display: none;
+}
+
+.acc-gender-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid #eeeeee;
+  background: none;
+  width: 100%;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.acc-gender-option:last-child {
+  border-bottom: 0;
+}
+
+.acc-gender-option__box {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #333333;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+  background: transparent;
+}
+
+.acc-gender-option__box--checked {
+  background-color: #111111;
+  border-color: #111111;
+}
+
+.acc-gender-option__box--checked svg {
+  color: #ffffff;
+}
+
+.acc-gender-option__label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #111111;
+}
+
+/* ── Birthday Picker ── */
+.acc-birthday-picker {
+  display: flex;
+  gap: 4px;
+  height: 200px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.acc-birthday-col {
+  flex: 1;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.acc-birthday-col::-webkit-scrollbar {
+  display: none;
+}
+
+.acc-birthday-item {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #999999;
+  scroll-snap-align: center;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.acc-birthday-item--selected {
+  background-color: rgba(197, 147, 52, 0.15);
+  color: #c59334;
+  font-weight: 600;
+}
+
+/* ── Confirm Button ── */
+.acc-confirm-btn {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #c59334;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.acc-confirm-btn:active {
+  opacity: 0.85;
+}
+
+.acc-confirm-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* ── Static (non-clickable) Row ── */
+.acc-row--static {
+  cursor: default;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ── Sheet Error Message ── */
+.acc-sheet-error {
+  font-size: 13px;
+  font-weight: 500;
+  color: #d32f2f;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* ── Sheet Form Fields (Phone, Email, Password) ── */
+.acc-sheet-form {
+  margin-bottom: 16px;
+}
+
+.acc-sheet-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.acc-sheet-label__req {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.acc-sheet-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: #111111;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.acc-sheet-input::placeholder {
+  color: #9ca3af;
+}
+
+.acc-sheet-input:focus {
+  border-color: #111111;
+}

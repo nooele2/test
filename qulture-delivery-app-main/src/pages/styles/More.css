@@ -1,0 +1,144 @@
+/* More (Settings) Page Styles
+   Matches Figma Settings hi-fi design.
+   Dark nav bar, light theme body.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.more-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav Bar ── */
+.more-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.more-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.more-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Body ── */
+.more-body {
+  flex: 1;
+  padding: 0 20px 100px;
+}
+
+/* ── User Row ── */
+.more-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.more-user__avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.more-user__avatar--placeholder {
+  background-color: #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+}
+
+.more-user__name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--theme-text-primary);
+}
+
+/* ── Section ── */
+.more-section {
+  margin-top: 24px;
+}
+
+.more-section__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--theme-text-primary);
+  margin-bottom: 4px;
+}
+
+/* ── Row ── */
+.more-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 15px 0;
+  border: 0;
+  border-bottom: 1px solid #eeeeee;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.more-row:last-child {
+  border-bottom: none;
+}
+
+.more-row__label {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--theme-text-primary);
+}
+
+.more-row__chevron {
+  color: #999999;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Logout Button ── */
+.more-logout-btn {
+  width: 100%;
+  margin-top: 32px;
+  padding: 15px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.more-logout-btn:active {
+  opacity: 0.85;
+}

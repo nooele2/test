@@ -1,0 +1,225 @@
+/* Menu Page Styles
+   Follows same spacing/color patterns as Landing page.
+   Side padding: 20px
+   Search bar: dark #111, same as Landing
+   Categories: horizontal scroll, 50px circles, 12px labels
+   Grid: 2-column food card layout
+   Page bg: white (light theme)
+*/
+
+/* ── Page Container ── */
+.menu-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+}
+
+/* ── Search Bar ── */
+.menu-search {
+  padding: 8px 20px 20px;
+}
+
+.menu-search__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #111111;
+  border-radius: 20px;
+  padding: 7px 13px;
+  height: 35px;
+}
+
+.menu-search__icon {
+  color: #d9d9d9;
+  flex-shrink: 0;
+}
+
+.menu-search__input {
+  background: transparent;
+  font-size: 12px;
+  outline: none;
+  flex: 1;
+  border: none;
+  color: white;
+}
+
+.menu-search__input::placeholder {
+  color: #d9d9d9;
+}
+
+.menu-search__filter-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: #d9d9d9;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Category Row ── */
+.menu-categories {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 0 20px 24px;
+}
+
+.menu-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu-category__icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  background: #f0f0f0;
+  overflow: hidden;
+  position: relative;
+}
+
+.menu-category__icon--active {
+  background: var(--color-accent-dark);
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+
+.menu-category__img {
+  width: 95%;
+  height: 95%;
+  object-fit: contain;
+}
+
+.menu-category__label {
+  font-size: 12px;
+  color: var(--theme-text-primary);
+  white-space: nowrap;
+  font-family: var(--font-sans);
+}
+
+/* ── Menu Grid ── */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px 16px;
+  padding: 0 20px 100px;
+}
+
+/* ── Menu Food Card (grid version) ── */
+.menu-card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.menu-card__image-wrapper {
+  position: relative;
+}
+
+.menu-card__image {
+  width: 100%;
+  height: 95px;
+  object-fit: cover;
+}
+
+.menu-card__fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: white;
+}
+
+.menu-card__body {
+  padding: 10px 9px 12px;
+}
+
+.menu-card__name {
+  font-size: 10px;
+  font-weight: 400;
+  color: white;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 24px;
+}
+
+.menu-card__desc {
+  font-size: 6px;
+  color: #efefef;
+  margin-top: 4px;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.menu-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.menu-card__price {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.menu-card__add-btn {
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-accent);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  color: black;
+}
+
+.menu-card__fav-btn--active {
+  color: #ef4444;
+}
+
+/* ── Empty / Error state ── */
+.menu-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 16px;
+  color: var(--theme-text-secondary, #888);
+  font-size: 14px;
+  text-align: center;
+}
+
+.menu-empty__retry {
+  background-color: var(--color-accent);
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}

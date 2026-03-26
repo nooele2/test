@@ -1,0 +1,126 @@
+/* ProductCard — shared food/menu item card
+   Dark card with image, heart, title, desc, price, + button.
+   160 × auto — used inside HorizontalCardList.
+*/
+
+.product-card {
+  flex-shrink: 0;
+  width: 160px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: transform 0.15s ease;
+}
+
+.product-card:active {
+  transform: scale(0.97);
+}
+
+/* ── Image ── */
+.product-card__image-wrapper {
+  position: relative;
+}
+
+.product-card__image {
+  width: 100%;
+  height: 95px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Favorite heart ── */
+.product-card__fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: white;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.product-card__fav-btn--active {
+  color: #ef4444;
+  animation: heart-pop 0.35s cubic-bezier(0.17, 0.89, 0.32, 1.5);
+}
+
+.product-card__fav-btn:active {
+  transform: scale(1.3);
+}
+
+@keyframes heart-pop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.5); }
+  70%  { transform: scale(0.85); }
+  100% { transform: scale(1); }
+}
+
+/* ── Body ── */
+.product-card__body {
+  padding: 10px 9px 12px;
+}
+
+.product-card__name {
+  font-size: 10px;
+  font-weight: 400;
+  color: white;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 24px;
+}
+
+.product-card__desc {
+  font-size: 8px;
+  color: #efefef;
+  margin-top: 6px;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ── Footer (price + add button) ── */
+.product-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.product-card__price {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.product-card__add-btn {
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-accent);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  color: black;
+  transition: transform 0.15s ease;
+}
+
+.product-card__add-btn:active {
+  animation: btn-tap 0.3s ease;
+}
+
+@keyframes btn-tap {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}

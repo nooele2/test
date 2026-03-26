@@ -1,0 +1,158 @@
+/* Header Styles
+   Always dark regardless of theme.
+   Sticky top bar with safe-area support for notched devices.
+*/
+
+.header {
+  background-color: #111111;
+  padding: 16px 20px;
+  padding-top: calc(16px + env(safe-area-inset-top, 0px));
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__branch {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header__location-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header__location-label svg {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.header__location-text {
+  font-size: 12px;
+  color: var(--color-accent);
+  font-weight: 400;
+}
+
+.header__branch-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(30, 30, 30, 0.8);
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--color-accent);
+  cursor: pointer;
+}
+
+.header__branch-name {
+  font-size: 14px;
+  color: #dcbc71;
+  font-weight: 500;
+}
+
+.header__branch-btn svg {
+  color: var(--color-accent);
+}
+
+.header__branch-chevron {
+  transition: transform 0.2s ease;
+}
+
+.header__branch-chevron--open {
+  transform: rotate(180deg);
+}
+
+/* Branch picker dropdown */
+.header__branch-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 200px;
+  background-color: #1c1c1c;
+  border: 1px solid var(--color-accent);
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 100;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  animation: dropdownFadeIn 0.15s ease;
+}
+
+@keyframes dropdownFadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.header__branch-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 18px;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  text-align: left;
+  gap: 12px;
+}
+
+.header__branch-option + .header__branch-option {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.header__branch-option:active {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.header__branch-option--active {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.header__branch-option--active svg {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.header__bell-btn {
+  padding: 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  align-self: flex-start;
+  position: relative;
+}
+
+.header__bell-btn svg {
+  color: var(--color-accent);
+}
+
+/* Notification badge */
+.header__bell-badge {
+  position: absolute;
+  top: 8px;
+  right: 6px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 9999px;
+  background-color: #ef4444;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  pointer-events: none;
+}

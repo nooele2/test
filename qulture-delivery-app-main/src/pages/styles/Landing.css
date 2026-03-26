@@ -1,0 +1,74 @@
+/* Landing Page Styles (Guest View)
+   Component styles (ProductCard, SectionHeader, SearchBar,
+   HeroBanner) now live in components/styles/.
+   This file only contains page-level layout + Join CTA.
+*/
+
+/* ── Page Container ── */
+.landing-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+}
+
+/* ── Section Spacing ── */
+.landing-section {
+  padding-bottom: 24px;
+}
+
+.landing-section:last-child {
+  padding-bottom: 100px;
+}
+
+/* ── Join CTA Section ── */
+.landing-cta {
+  padding: 0 20px 24px;
+}
+
+.landing-cta__card {
+  background: black;
+  border-radius: 16px;
+  padding: 24px 26px;
+  overflow: hidden;
+  position: relative;
+}
+
+.landing-cta__title {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 8px;
+  line-height: 28px;
+}
+
+.landing-cta__desc {
+  font-size: 14px;
+  color: #94a3b8;
+  line-height: 20px;
+  margin-bottom: 20px;
+}
+
+.landing-cta__buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.landing-cta__btn--primary {
+  background-color: var(--color-accent);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+}
+
+.landing-cta__btn--secondary {
+  background: rgba(238, 233, 233, 0.218);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,128 @@
+/* Language Page Styles
+   Matches Figma Language Settings hi-fi design.
+   Dark nav bar, light theme body, gold accent save button.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.language-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav Bar ── */
+.language-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.language-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.language-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Body ── */
+.language-body {
+  flex: 1;
+  padding: 0 20px;
+  overflow-y: auto;
+}
+
+/* ── Section ── */
+.language-section {
+  margin-top: 24px;
+}
+
+.language-section__title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+/* ── Language Row ── */
+.language-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 14px 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.language-row:active {
+  opacity: 0.7;
+}
+
+.language-row__flag {
+  font-size: 26px;
+  line-height: 1;
+  width: 36px;
+  flex-shrink: 0;
+}
+
+.language-row__name {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--theme-text-primary);
+  flex: 1;
+  text-align: left;
+}
+
+.language-row__check {
+  color: #111111;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+/* ── Footer / Save Button ── */
+.language-footer {
+  padding: 16px 20px 28px;
+  background-color: var(--theme-bg);
+  border-top: 1px solid var(--theme-border);
+  margin-top: auto;
+}
+
+.language-save-btn {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #c59334;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.language-save-btn:active {
+  opacity: 0.85;
+}

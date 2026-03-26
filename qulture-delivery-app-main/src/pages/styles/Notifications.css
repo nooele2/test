@@ -1,0 +1,212 @@
+/* Notifications Page Styles
+   Matches Figma Notifications hi-fi design.
+   Dark nav bar, light theme body, grouped notification list.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.notif-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  padding-bottom: 100px;
+}
+
+/* ── Nav Bar ── */
+.notif-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.notif-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.notif-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+.notif-navbar__menu {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Section Header (Today / Yesterday + Mark all as read) ── */
+.notif-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 0;
+}
+
+.notif-section-header__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 28px;
+}
+
+.notif-section-header__action {
+  font-size: 14px;
+  font-weight: 400;
+  color: #c49234;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  line-height: 20px;
+}
+
+/* ── Section Date Label (Yesterday, etc.) ── */
+.notif-section-date {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 28px;
+  padding: 28px 20px 0;
+}
+
+/* ── Divider ── */
+.notif-divider {
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.06);
+  margin: 24px 20px 0;
+}
+
+/* ── Notification List ── */
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 24px 29px 0;
+}
+
+/* ── Notification Card ── */
+.notif-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+/* Icon Container */
+.notif-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Icon background colour variants */
+.notif-card__icon--arrived {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.notif-card__icon--delivery {
+  background-color: rgba(244, 123, 37, 0.1);
+  color: #f47b25;
+}
+
+.notif-card__icon--preparing {
+  background-color: #ffedd5;
+  color: #ea580c;
+}
+
+.notif-card__icon--points-earned {
+  background-color: #fef9c3;
+  color: #ca8a04;
+}
+
+.notif-card__icon--restaurant {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.notif-card__icon--payment-success {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.notif-card__icon--points-redeemed {
+  background-color: #f3e8ff;
+  color: #9333ea;
+}
+
+.notif-card__icon--payment-failed {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.notif-card__icon--cancelled {
+  background-color: #f1f5f9;
+  color: #64748b;
+}
+
+/* Card Body */
+.notif-card__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Title Row */
+.notif-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.notif-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 24px;
+}
+
+.notif-card__time {
+  font-size: 12px;
+  font-weight: 400;
+  color: #94a3b8;
+  line-height: 16px;
+  text-align: right;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Description */
+.notif-card__desc {
+  font-size: 12px;
+  font-weight: 400;
+  color: #475569;
+  line-height: 20px;
+}

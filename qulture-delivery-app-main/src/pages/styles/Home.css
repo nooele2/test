@@ -1,0 +1,60 @@
+/* Home Page Styles (Signed-In Landing)
+   Component styles (ProductCard, SectionHeader, SearchBar,
+   HeroBanner, CardSkeleton) now live in components/styles/.
+   This file only contains page-level layout.
+*/
+
+/* ── Page Container ── */
+.home-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  overscroll-behavior-y: contain;
+}
+
+/* ── Section Spacing ── */
+.home-section {
+  padding-bottom: 24px;
+  animation: section-enter 0.4s ease both;
+}
+
+.home-section:nth-child(3) { animation-delay: 0s; }
+.home-section:nth-child(4) { animation-delay: 0.06s; }
+.home-section:nth-child(5) { animation-delay: 0.12s; }
+.home-section:nth-child(6) { animation-delay: 0.18s; }
+
+.home-section--last {
+  padding-bottom: 100px;
+}
+
+@keyframes section-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Pull-to-refresh indicator ── */
+.home-refresh {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  transition: height 0.2s ease;
+}
+
+.home-refresh__spinner {
+  width: 24px;
+  height: 24px;
+  border: 2.5px solid #333;
+  border-top-color: var(--color-accent, #c59334);
+  border-radius: 50%;
+  animation: refresh-spin 0.6s linear infinite;
+  margin: 12px 0;
+}
+
+@keyframes refresh-spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,297 @@
+/* Sign Up Page Styles
+   Auth registration form — white bg, no bottom nav.
+   Gold accent for CTA button (gold bg, white text).
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.signup-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Top Nav ── */
+.signup-nav {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.signup-nav__back {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111111;
+  cursor: pointer;
+}
+
+/* ── Body ── */
+.signup-body {
+  flex: 1;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 40px;
+}
+
+/* ── Title ── */
+.signup-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* ── Error Banner ── */
+.signup-error {
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 14px;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  margin-bottom: 32px;
+}
+
+/* ── Form ── */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Field Group ── */
+.signup-field {
+  margin-bottom: 16px;
+}
+
+.signup-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.signup-label__req {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.signup-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: #111111;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.signup-input::placeholder {
+  color: #9ca3af;
+}
+
+.signup-input:focus {
+  border-color: #111111;
+}
+
+/* ── Select ── */
+.signup-select {
+  width: 100%;
+  padding: 14px 40px 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: #111111;
+  background-color: #ffffff;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.signup-select:focus {
+  border-color: #111111;
+}
+
+.signup-select--placeholder {
+  color: #9ca3af;
+}
+
+/* ── Date Input ── */
+.signup-input[type="date"] {
+  position: relative;
+}
+
+.signup-input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+/* ── Checkboxes ── */
+.signup-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.signup-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.signup-checkbox__box {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #333333;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+  background: transparent;
+}
+
+.signup-checkbox__box--checked {
+  background-color: #111111;
+  border-color: #111111;
+}
+
+.signup-checkbox__box--checked svg {
+  color: #ffffff;
+}
+
+.signup-checkbox__text {
+  font-size: 13px;
+  font-weight: 400;
+  color: #333333;
+  line-height: 1.4;
+}
+
+.signup-checkbox__link {
+  color: #111111;
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: var(--font-sans);
+}
+
+/* ── Sign Up Button ── */
+.signup-btn {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.signup-btn:active {
+  opacity: 0.85;
+}
+
+/* ── Divider ── */
+.signup-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.signup-divider__line {
+  flex: 1;
+  height: 1px;
+  background-color: #e5e5e5;
+}
+
+.signup-divider__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #999999;
+  white-space: nowrap;
+}
+
+/* ── Google Button ── */
+.signup-google-btn {
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.signup-google-btn:active {
+  opacity: 0.85;
+}
+
+.signup-google-btn__icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.signup-google-btn__text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  font-family: var(--font-sans);
+}
+
+/* ── Login Footer ── */
+.signup-login {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #666666;
+}
+
+.signup-login__link {
+  color: #c59334;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 14px;
+  font-family: var(--font-sans);
+}

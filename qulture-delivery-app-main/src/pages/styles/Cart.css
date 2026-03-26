@@ -1,0 +1,703 @@
+/* Cart Page Styles
+   Matches Figma Cart-Pick-up hi-fi design.
+   Dark nav bar, light theme body, gold accent.
+   Side padding: 20px.
+*/
+
+/* ── Page Container ── */
+.cart-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  padding-bottom: 100px;
+}
+
+/* ── Nav Bar ── */
+.cart-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.cart-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.cart-navbar__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.45px;
+}
+
+/* ── Branch Location ── */
+.cart-branch {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+}
+
+.cart-branch__icon {
+  background: rgba(197, 147, 52, 0.1);
+  border-radius: 12px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cart-branch__icon svg {
+  color: #c59334;
+}
+
+.cart-branch__info {
+  flex: 1;
+}
+
+.cart-branch__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #000000;
+  line-height: 22px;
+}
+
+.cart-branch__name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  line-height: 22px;
+}
+
+.cart-branch__edit {
+  font-size: 12px;
+  font-weight: 500;
+  color: #c49234;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+/* ── Delivery / Pick-up Toggle ── */
+.cart-toggle {
+  display: flex;
+  align-items: center;
+  background: rgba(197, 147, 52, 0.1);
+  border-radius: 12px;
+  padding: 4px;
+  margin: 0 20px 24px;
+  height: 48px;
+}
+
+.cart-toggle__btn {
+  flex: 1;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: transparent;
+  color: #64748b;
+}
+
+.cart-toggle__btn--active {
+  background: #ffffff;
+  color: #c59334;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ── Section Heading ── */
+.cart-section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 20px;
+  text-transform: capitalize;
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+/* ── Detail Cards (Time Picker, Contact) ── */
+.cart-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 20px;
+  margin-bottom: 30px;
+}
+
+.cart-detail-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(197, 147, 52, 0.1);
+  border: 1px solid rgba(197, 147, 52, 0.2);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.cart-detail-card__left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-detail-card__icon {
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cart-detail-card__icon svg {
+  color: #c59334;
+}
+
+.cart-detail-card__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-detail-card__value {
+  font-size: 12px;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 24px;
+}
+
+.cart-detail-card__label {
+  font-size: 10px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 16px;
+}
+
+.cart-detail-card__edit {
+  font-size: 12px;
+  font-weight: 500;
+  color: #c59334;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+/* ── Items Section ── */
+.cart-items-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+.cart-items-header__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 20px;
+}
+
+.cart-items-header__title span {
+  font-size: 16px;
+}
+
+.cart-items-header__add {
+  font-size: 14px;
+  font-weight: 600;
+  color: #c59334;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+/* ── Cart Item Row ── */
+.cart-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 20px;
+  margin-bottom: 30px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cart-item__image {
+  width: 100px;
+  height: 85px;
+  border-radius: 5px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cart-item__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.cart-item__top {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.cart-item__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.cart-item__name {
+  font-size: 12px;
+  font-weight: 500;
+  color: #000000;
+  line-height: 14px;
+}
+
+.cart-item__desc {
+  font-size: 10px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 12px;
+}
+
+.cart-item__edit {
+  font-size: 12px;
+  font-weight: 500;
+  color: #c49234;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.cart-item__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 16px;
+}
+
+.cart-item__price {
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+  line-height: 12px;
+}
+
+/* ── Quantity Control ── */
+.cart-qty {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cart-qty__btn {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: #c59334;
+  color: #ffffff;
+  padding: 0;
+}
+
+.cart-qty__count {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  min-width: 16px;
+}
+
+/* ── Promo Code ── */
+.cart-promo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-bottom: 30px;
+}
+
+.cart-promo__input-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(197, 147, 52, 0.1);
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-right: 12px;
+  overflow: hidden;
+}
+
+.cart-promo__input-wrap svg {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.cart-promo__input {
+  border: 0;
+  background: transparent;
+  outline: none;
+  font-size: 12px;
+  font-weight: 500;
+  color: #0f172a;
+  width: 100%;
+  font-family: inherit;
+}
+
+.cart-promo__input::placeholder {
+  color: #64748b;
+}
+
+.cart-promo__btn {
+  background: #c59334;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ── Loyalty Points ── */
+.cart-loyalty {
+  background: rgba(197, 147, 52, 0.05);
+  border: 1px solid rgba(197, 147, 52, 0.1);
+  border-radius: 16px;
+  padding: 17px;
+  margin: 0 20px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cart-loyalty__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-loyalty__header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-loyalty__star {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c59334;
+}
+
+.cart-loyalty__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 24px;
+}
+
+.cart-loyalty__points {
+  font-size: 16px;
+  font-weight: 700;
+  color: #c59334;
+  line-height: 24px;
+}
+
+.cart-loyalty__desc {
+  font-size: 12px;
+  font-weight: 400;
+  color: #64748b;
+  line-height: 16px;
+}
+
+/* ── Loyalty Slider ── */
+.cart-loyalty__slider {
+  position: relative;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 9999px;
+  width: 100%;
+}
+
+.cart-loyalty__slider-fill {
+  height: 100%;
+  background: #c59334;
+  border-radius: 9999px;
+  position: relative;
+  width: 60%;
+}
+
+.cart-loyalty__slider-handle {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #c59334;
+  box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0px 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.cart-loyalty__labels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-loyalty__label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: capitalize;
+  line-height: 15px;
+}
+
+.cart-loyalty__label--active {
+  font-weight: 600;
+  color: #c59334;
+  text-align: center;
+}
+
+/* ── Recommended Section ── */
+.cart-recommended {
+  padding: 0 20px;
+  margin-bottom: 30px;
+}
+
+.cart-recommended__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+.cart-recommended__scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.cart-recommended__scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── Recommended Food Card (dark, same as menu) ── */
+.cart-food-card {
+  flex-shrink: 0;
+  width: 160px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cart-food-card__image-wrap {
+  width: 160px;
+  height: 95px;
+  position: relative;
+}
+
+.cart-food-card__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.cart-food-card__heart {
+  position: absolute;
+  top: 74px;
+  right: 2px;
+  width: 24px;
+  height: 24px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1;
+}
+
+.cart-food-card__heart svg {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.cart-food-card__body {
+  background: #1e1e1e;
+  padding: 10px 9px 12px;
+  border-radius: 0 0 10px 10px;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.cart-food-card__name {
+  font-size: 10px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 12px;
+  margin-bottom: 4px;
+}
+
+.cart-food-card__desc {
+  font-size: 6px;
+  font-weight: 400;
+  color: #efefef;
+  line-height: 12px;
+  margin-bottom: auto;
+}
+
+.cart-food-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.cart-food-card__price {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 12px;
+}
+
+.cart-food-card__add {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #c59334;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.cart-food-card__add svg {
+  color: #ffffff;
+  width: 10px;
+  height: 10px;
+}
+
+/* ── Price Summary ── */
+.cart-summary {
+  padding: 0 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cart-summary__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cart-summary__row--default {
+  color: #64748b;
+}
+
+.cart-summary__row--discount {
+  color: #c59334;
+}
+
+.cart-summary__divider {
+  height: 1px;
+  background: #e2e8f0;
+  width: 100%;
+}
+
+.cart-summary__total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-summary__total-label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 28px;
+}
+
+.cart-summary__total-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 28px;
+  text-align: right;
+}
+
+/* ── Checkout Button ── */
+.cart-checkout {
+  margin: 0 20px 30px;
+  background: #c59334;
+  border: 0;
+  border-radius: 8px;
+  width: calc(100% - 40px);
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cart-checkout__label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 28px;
+}

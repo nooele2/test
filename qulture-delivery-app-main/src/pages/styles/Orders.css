@@ -1,0 +1,249 @@
+/* Orders Page Styles
+   Matches Figma hi-fi Orders design.
+   Simple nav bar header, 3 tabs, redesigned order cards.
+   Side padding: 20px, light theme.
+*/
+
+/* ── Page Container ── */
+.orders-page {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+}
+
+/* ── Nav Bar (simple header) ── */
+.orders-navbar {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 18px 20px;
+}
+
+.orders-navbar__back {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.orders-navbar__title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ── Tabs ── */
+.orders-tabs {
+  display: flex;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0 4px;
+}
+
+.orders-tab {
+  flex: 1;
+  padding: 16px 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  border: 0;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+  background: transparent;
+  border-bottom: 3px solid transparent;
+  color: #999999;
+}
+
+.orders-tab--active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* ── Order List ── */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 20px 100px;
+}
+
+/* ── Order Card ── */
+.order-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 18px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Card Header: Timestamp + Order ID + Status Badge */
+.order-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.order-card__header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.order-card__timestamp {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.order-card__order-id {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--theme-text-primary);
+}
+
+/* Status Badges */
+.order-card__badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 9999px;
+}
+
+.order-card__badge--completed {
+  background-color: rgba(34, 139, 34, 0.1);
+  color: #228b22;
+}
+
+.order-card__badge--in-progress {
+  background-color: rgba(197, 147, 52, 0.12);
+  color: var(--color-accent);
+}
+
+.order-card__badge--cancelled {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+
+/* Food Tile Row */
+.order-card__tile {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.order-card__image-wrapper {
+  width: 100px;
+  height: 78px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background-color: #1e1e1e;
+}
+
+.order-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.order-card__tile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.order-card__tile-meta {
+  font-size: 12px;
+  color: #888888;
+  margin-bottom: 4px;
+}
+
+.order-card__tile-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--theme-text-primary);
+  line-height: 1.4;
+}
+
+/* Bottom Section: Total Price + Reorder */
+.order-card__footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.order-card__price-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-card__price-label {
+  font-size: 12px;
+  color: #888888;
+  margin-bottom: 2px;
+}
+
+.order-card__price {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--theme-text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.order-card__price-currency {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--theme-text-primary);
+}
+
+/* Reorder / Track Order Buttons */
+.order-card__btn--reorder {
+  background-color: var(--color-accent);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 9999px;
+  border: 0;
+  cursor: pointer;
+}
+
+.order-card__btn--track {
+  background-color: var(--color-accent);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 9999px;
+  border: 0;
+  cursor: pointer;
+}
+
+/* ── Empty State ── */
+.orders-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #888888;
+  text-align: center;
+}
+
+.orders-empty__text {
+  font-size: 15px;
+  margin-top: 12px;
+  color: #999999;
+}
